@@ -1,0 +1,15 @@
+{
+  "name": "llm-router",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Intelligent 4-tier LLM routing proxy",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/classify.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
